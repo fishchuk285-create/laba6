@@ -1,6 +1,5 @@
-
-def unique(func):
-    def wrapper():
-        result = func()
-        return list(set(result))
-    return wrapper
+def unique(func):  # Створюємо декоратор unique
+    def wrapper():  # Створюємо внутрішню функцію
+        result = func()  # Викликаємо основну функцію та зберігаємо результат
+        return list(set(result))  # Видаляємо повтори та перетворюємо результат у список
+    return wrapper  # Повертаємо обгортку
